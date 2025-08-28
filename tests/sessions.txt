@@ -1,0 +1,17 @@
+SAMPLE SESSION - replace with real outputs after you run commands.
+
+>>> create a fastapi project named myapp
+{ ... json log ... }
+
+>>> create file examples/hello.txt
+{ ... json log ... }
+
+>>> edit file examples/hello.txt add Hello from Mukkti
+{ ... json log ... }
+
+>>> commit with message Initial scaffold
+{ ... json log ... }
+
+>>> show logs
+timestamp,task,description,status,error,latency_ms,meta
+...
