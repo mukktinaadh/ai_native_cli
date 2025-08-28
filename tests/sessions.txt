@@ -1,17 +1,51 @@
-SAMPLE SESSION - replace with real outputs after you run commands.
-
+(venv) (base) rmn@MacBook-Air ai_native_cli % python cli.py shell
+AI-Native-CLI shell — type 'exit' to quit
 >>> create a fastapi project named myapp
-{ ... json log ... }
-
+{
+  "timestamp": "2025-08-28T11:00:59.151984",
+  "task": "create_fastapi",
+  "description": "Created FastAPI scaffold at ./myapp",
+  "status": "success",
+  "error": "",
+  "latency_ms": 1.84,
+  "meta": "{\"project\": \"myapp\", \"source\": \"rules\"}"
+}
 >>> create file examples/hello.txt
-{ ... json log ... }
-
+{
+  "timestamp": "2025-08-28T11:01:08.307676",
+  "task": "create_file",
+  "description": "Created examples/hello.txt",
+  "status": "success",
+  "error": "",
+  "latency_ms": 1.3,
+  "meta": "{\"source\": \"rules\"}"
+}
 >>> edit file examples/hello.txt add Hello from Mukkti
-{ ... json log ... }
-
+{
+  "timestamp": "2025-08-28T11:01:21.389384",
+  "task": "edit_file",
+  "description": "Edited examples/hello.txt",
+  "status": "success",
+  "error": "",
+  "latency_ms": 1.07,
+  "meta": "{\"source\": \"rules\"}"
+}
 >>> commit with message Initial scaffold
-{ ... json log ... }
-
+{
+  "timestamp": "2025-08-28T11:01:28.977405",
+  "task": "git_commit",
+  "description": "Committed: Initial scaffold",
+  "status": "success",
+  "error": "",
+  "latency_ms": 92.54,
+  "meta": "{\"source\": \"rules\"}"
+}
 >>> show logs
 timestamp,task,description,status,error,latency_ms,meta
-...
+2025-08-28T11:00:59.151984,create_fastapi,Created FastAPI scaffold at ./myapp,success,,1.84,"{""project"": ""myapp"", ""source"": ""rules""}"
+2025-08-28T11:01:08.307676,create_file,Created examples/hello.txt,success,,1.3,"{""source"": ""rules""}"
+2025-08-28T11:01:21.389384,edit_file,Edited examples/hello.txt,success,,1.07,"{""source"": ""rules""}"
+2025-08-28T11:01:28.977405,git_commit,Committed: Initial scaffold,success,,92.54,"{""source"": ""rules""}"
+
+>>> exit
+bye
